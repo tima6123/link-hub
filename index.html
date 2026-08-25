@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkHub | Моє портфоліо</title>
+    <!-- Підключення стилів -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Іконки FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Кнопка зміни теми -->
+    <button id="theme-toggle" title="Змінити тему">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <div class="container">
+        <!-- Аватар та інформація про користувача -->
+        <div class="profile-header">
+            <div class="avatar-container">
+                <img src="https://lh5.googleusercontent.com/proxy/RqPYQN_fsRwyl0ooViKw6Zkq0qaPFWydfmpUDfeH9HUm9JUH63D8VO0Hl8T4de-L7r3FW2mwf99qJ_TEVrKao2cGupLLkyOpItdnKWj65ENgKaT4UUFiyWEO7snUZ3UlogwfApUj5nn05WKvMHqhjpKuTNq7MVyHIXaO71XBp1D5ayp2cUaK11M1VqTuLjcJspqxyPBa5LXW90XbYph1FURHu_Oh8BPYb2I9GSONpUh0mnsJInnKJ4XIZxx_0_1FPcicFDI0GgRYddH037uyICaTstpVZeUdUU-_tXd-LmR-qgRX_D4leO2K31CeIyaL3JmzE_JCUJ62ftpL6Xy09wYnV09vZZzS" alt="Аватар" class="avatar">
+                <span class="status-badge" title="Онлайн"><i class="fa-solid fa-circle"></i></span>
+            </div>
+            <h1>Тимофій</h1>
+            <p class="bio">Frontend-розробник & Студент LOGIKA IT 💻<br>Створюю круті веб-сайти та інтерфейси.</p>
+        </div>
+
+        <!-- Список посилань (LinkHub) -->
+        <div class="links-container">
+            <a href="https://github.com" target="_blank" class="link-card" data-click="github">
+                <div class="link-icon"><i class="fa-brands fa-github"></i></div>
+                <div class="link-text">
+                    <span class="link-title">GitHub</span>
+                    <span class="link-subtitle">Мої репозиторії та проєкти</span>
+                </div>
+                <div class="link-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="https://t.me" target="_blank" class="link-card" data-click="telegram">
+                <div class="link-icon"><i class="fa-brands fa-telegram"></i></div>
+                <div class="link-text">
+                    <span class="link-title">Telegram</span>
+                    <span class="link-subtitle">Зв'язатися зі мною напряму</span>
+                </div>
+                <div class="link-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="https://instagram.com" target="_blank" class="link-card" data-click="instagram">
+                <div class="link-icon"><i class="fa-brands fa-instagram"></i></div>
+                <div class="link-text">
+                    <span class="link-title">Instagram</span>
+                    <span class="link-subtitle">Моє життя та закулісся кодингу</span>
+                </div>
+                <div class="link-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+
+            <a href="#projects" class="link-card" data-click="portfolio">
+                <div class="link-icon"><i class="fa-solid fa-code"></i></div>
+                <div class="link-text">
+                    <span class="link-title">Мої найкращі проєкти</span>
+                    <span class="link-subtitle">Переглянути останні роботи</span>
+                </div>
+                <div class="link-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+        </div>
+
+        <!-- Футер з лічильником кліків -->
+        <footer class="footer">
+            <p>&copy; 2026 LinkHub. Всі права захищені.</p>
+            <p class="stats">Загальна кількість переходів: <span id="click-count">0</span></p>
+        </footer>
+    </div>
+
+    <!-- Підключення скрипта -->
+    <script src="script.js"></script>
+</body>
+</html>
